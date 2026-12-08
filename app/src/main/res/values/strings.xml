@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Ponjika</string>
+    <string name="widget_description">পঞ্জিকা — বাংলা তারিখ, তিথি ও আসন্ন উৎসব</string>
+    <string name="widget_compact_description">পঞ্জিকা (ছোট) — আজকের বাংলা তারিখ ও তিথি</string>
+</resources>

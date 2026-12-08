@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ponjika_emerald_deep">#FF0D4A3A</color>
+    <color name="ponjika_emerald">#FF0D6E52</color>
+    <color name="ponjika_sage_surface">#FFEEF4F0</color>
+    <color name="ponjika_dark_surface">#FF081410</color>
+    <color name="ponjika_gold">#FFD4A24C</color>
+</resources>
